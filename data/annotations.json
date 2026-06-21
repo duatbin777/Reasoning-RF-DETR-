@@ -1,0 +1,102 @@
+[
+    {
+        "image_path": "data/images\\image_000.jpg",
+        "mask_path": "data/masks\\mask_000.png",
+        "text": "画面中那个蓝色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_001.jpg",
+        "mask_path": "data/masks\\mask_001.png",
+        "text": "画面中那个绿色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_002.jpg",
+        "mask_path": "data/masks\\mask_002.png",
+        "text": "画面中那个红色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_003.jpg",
+        "mask_path": "data/masks\\mask_003.png",
+        "text": "画面中那个绿色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_004.jpg",
+        "mask_path": "data/masks\\mask_004.png",
+        "text": "画面中那个蓝色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_005.jpg",
+        "mask_path": "data/masks\\mask_005.png",
+        "text": "画面中那个蓝色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_006.jpg",
+        "mask_path": "data/masks\\mask_006.png",
+        "text": "画面中那个红色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_007.jpg",
+        "mask_path": "data/masks\\mask_007.png",
+        "text": "画面中那个红色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_008.jpg",
+        "mask_path": "data/masks\\mask_008.png",
+        "text": "画面中那个绿色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_009.jpg",
+        "mask_path": "data/masks\\mask_009.png",
+        "text": "画面中那个蓝色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_010.jpg",
+        "mask_path": "data/masks\\mask_010.png",
+        "text": "画面中那个绿色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_011.jpg",
+        "mask_path": "data/masks\\mask_011.png",
+        "text": "画面中那个绿色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_012.jpg",
+        "mask_path": "data/masks\\mask_012.png",
+        "text": "画面中那个红色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_013.jpg",
+        "mask_path": "data/masks\\mask_013.png",
+        "text": "画面中那个蓝色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_014.jpg",
+        "mask_path": "data/masks\\mask_014.png",
+        "text": "画面中那个蓝色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_015.jpg",
+        "mask_path": "data/masks\\mask_015.png",
+        "text": "画面中那个蓝色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_016.jpg",
+        "mask_path": "data/masks\\mask_016.png",
+        "text": "画面中那个蓝色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_017.jpg",
+        "mask_path": "data/masks\\mask_017.png",
+        "text": "画面中那个绿色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_018.jpg",
+        "mask_path": "data/masks\\mask_018.png",
+        "text": "画面中那个红色的方形物体"
+    },
+    {
+        "image_path": "data/images\\image_019.jpg",
+        "mask_path": "data/masks\\mask_019.png",
+        "text": "画面中那个红色的方形物体"
+    }
+]
